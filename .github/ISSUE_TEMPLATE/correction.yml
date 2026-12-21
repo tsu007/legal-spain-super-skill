@@ -1,0 +1,49 @@
+name: Correction / Corrección
+description: Something in the skill is wrong or out of date / Algo es incorrecto o está desactualizado
+title: "[Corrección] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. You can write in Spanish or English. Please do not include confidential or client information.
+        Gracias por colaborar. Puedes escribir en español o en inglés. No incluyas información confidencial ni de clientes.
+  - type: input
+    id: section
+    attributes:
+      label: Section / Sección
+      description: Section number or heading in SKILL.md (e.g. §4.5)
+      placeholder: "§4.5"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text / Texto actual
+      description: Quote what the skill says now
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed correction / Corrección propuesta
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Primary source / Fuente primaria
+      description: Link to BOE (consolidated), EUR-Lex, CENDOJ, CURIA, AEPD, etc., with the article and date
+      placeholder: "https://www.boe.es/buscar/act.php?id=... art. X (última actualización dd/mm/aaaa)"
+    validations:
+      required: true
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: How sure are you? / ¿Grado de seguridad?
+      options:
+        - Confirmed in the primary source / Confirmado en la fuente
+        - Likely, needs a second opinion / Probable, conviene contrastar
+        - Unsure, opening for discussion / No estoy seguro/a, para debatir
+    validations:
+      required: true

@@ -1,0 +1,32 @@
+name: Suggestion / Sugerencia
+description: Propose a new topic, template or improvement / Propón un tema, plantilla o mejora
+title: "[Sugerencia] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome in Spanish or English. Do not include confidential or client information.
+        Se aceptan ideas en español o en inglés. No incluyas información confidencial ni de clientes.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Suggestion / Sugerencia
+      description: What should be added or changed, and why?
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Area / Área
+      placeholder: "Contracts, data protection, employment, public sector, foral law..."
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources (optional) / Fuentes (opcional)
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Collaboration / Colaboración
+      options:
+        - label: I can help draft or review this / Puedo ayudar a redactarlo o revisarlo
