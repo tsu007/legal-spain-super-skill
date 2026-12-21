@@ -39,22 +39,22 @@ Every correction needs a **primary source**: BOE, EUR-Lex, CENDOJ, CURIA or the 
 
 ### Open points to verify
 
-These items were changing when the skill was written and are marked **[verificar]** in `SKILL.md`. Confirming any of them is a good first contribution:
+These items were changing when the skill was written and are marked **[verificar]** in `SKILL.md`. Each one has its own issue: comment there with what you find. Confirming any of them is a good first contribution:
 
-- [ ] Raising the minors' consent age from 14 to 16 (art. 7 LOPDGDD reform)
-- [ ] Scope of the exceptions to the MASC requirement (LO 1/2025)
-- [ ] Judicial non-working days from 24 December to 6 January after LO 1/2025
-- [ ] Timetable for mandatory B2B e-invoicing (Ley 18/2022 "Crea y Crece")
-- [ ] Spanish NIS2 transposition law, and whether RDL 12/2018 still applies
-- [ ] AI Act high-risk deadlines and the EU "Digital Omnibus" proposal
-- [ ] DORA incident reporting deadlines (RTS/ITS)
-- [ ] Spanish transposition of the EU Pay Transparency Directive (2023/970)
-- [ ] EU–US Data Privacy Framework: appeal against *Latombe* (T-553/23)
-- [ ] New SCCs for importers already subject to the RGPD (art. 3.2)
-- [ ] UK adequacy decision renewal after the Data (Use and Access) Act 2025
-- [ ] Foreign investment screening thresholds (art. 7 bis Ley 19/2003)
-- [ ] Mexico's new LFPDPPP (2025) and Chile's Ley 21.719 start date
-- [ ] Website of the Autoridad Independiente de Protección del Informante
+- [ ] Raising the minors' consent age from 14 to 16 (art. 7 LOPDGDD reform) ([#1](https://github.com/tsu007/legal-spain-super-skill/issues/1))
+- [ ] Scope of the exceptions to the MASC requirement (LO 1/2025) ([#2](https://github.com/tsu007/legal-spain-super-skill/issues/2))
+- [ ] Judicial non-working days from 24 December to 6 January after LO 1/2025 ([#3](https://github.com/tsu007/legal-spain-super-skill/issues/3))
+- [ ] Timetable for mandatory B2B e-invoicing (Ley 18/2022 "Crea y Crece") ([#4](https://github.com/tsu007/legal-spain-super-skill/issues/4))
+- [ ] Spanish NIS2 transposition law, and whether RDL 12/2018 still applies ([#5](https://github.com/tsu007/legal-spain-super-skill/issues/5))
+- [ ] AI Act high-risk deadlines and the EU "Digital Omnibus" proposal ([#6](https://github.com/tsu007/legal-spain-super-skill/issues/6))
+- [ ] DORA incident reporting deadlines (RTS/ITS) ([#7](https://github.com/tsu007/legal-spain-super-skill/issues/7))
+- [ ] Spanish transposition of the EU Pay Transparency Directive (2023/970) ([#8](https://github.com/tsu007/legal-spain-super-skill/issues/8))
+- [ ] EU–US Data Privacy Framework: appeal against *Latombe* (T-553/23) ([#9](https://github.com/tsu007/legal-spain-super-skill/issues/9))
+- [ ] New SCCs for importers already subject to the RGPD (art. 3.2) ([#10](https://github.com/tsu007/legal-spain-super-skill/issues/10))
+- [ ] UK adequacy decision renewal after the Data (Use and Access) Act 2025 ([#11](https://github.com/tsu007/legal-spain-super-skill/issues/11))
+- [ ] Foreign investment screening thresholds (art. 7 bis Ley 19/2003) ([#12](https://github.com/tsu007/legal-spain-super-skill/issues/12))
+- [ ] Mexico's new LFPDPPP (2025) and Chile's Ley 21.719 start date ([#13](https://github.com/tsu007/legal-spain-super-skill/issues/13))
+- [ ] Website of the Autoridad Independiente de Protección del Informante ([#14](https://github.com/tsu007/legal-spain-super-skill/issues/14))
 
 ## Credits and licence
 
