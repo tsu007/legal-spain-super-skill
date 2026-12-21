@@ -85,7 +85,7 @@ Claude loads the skill on its own when a request involves Spanish legal work, or
 
 ## Example outputs
 
-The [`examples/`](examples/) folder shows what the skill produces, using fictional companies. They are also on the [website](https://tsu007.github.io/legal-spain-super-skill/#examples).
+The [`examples/`](examples/) folder shows what the skill produces, using fictional companies. They are also on the [website](https://tsu007.github.io/legal-spain-super-skill/#examples). Spanish versions are in [`examples/es/`](examples/es/).
 
 - [SaaS contract review](examples/contract-review.md): customer side, three Tier 1 redlines in Spanish and next steps
 - [NDA triage](examples/nda-triage.md): a counterparty NDA classified RED, with the reasons and redlines

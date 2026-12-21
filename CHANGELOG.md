@@ -10,8 +10,10 @@ All notable changes to this skill are listed here. Dates are in YYYY-MM-DD forma
 - Three new examples: SaaS contract review, ransomware incident response, whistleblowing risk memo.
 - Monthly link check workflow that opens an issue for broken links.
 - Discussion forms for ideas and questions.
+- Spanish versions of the five examples (`examples/es/`), published on the Spanish site.
 
 ### Changed
+- Spanish README and Spanish site rewritten to use Spanish legal terms instead of English ones (for example, *propuestas de redacción* instead of "redlines", *acuerdo de confidencialidad* instead of "NDA", *cumplimiento normativo* instead of "compliance"); US concepts are named in Spanish, with the English term in brackets.
 - Authority websites in Appendix B are now links; APDCAT address corrected to apdcat.gencat.cat.
 
 ## [2.0-es] — 2026-12-21

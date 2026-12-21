@@ -51,6 +51,14 @@ EXAMPLES = {
     "risk-memo": "Example: risk memo — no whistleblowing channel (Ley 2/2023)",
 }
 
+EXAMPLES_ES = {
+    "nda-triage": "Ejemplo: clasificación de un acuerdo de confidencialidad (Ley 1/2019)",
+    "contract-review": "Ejemplo: revisión de un contrato de software como servicio",
+    "breach-response": "Ejemplo: ataque de secuestro de datos — qué notificar y cuándo",
+    "erasure-request": "Ejemplo: solicitud de supresión con bloqueo (art. 32 LOPDGDD)",
+    "risk-memo": "Ejemplo: evaluación de riesgo — empresa sin canal de denuncias (Ley 2/2023)",
+}
+
 MD_EXT = ["tables", "fenced_code", "toc", "sane_lists"]
 
 
@@ -76,13 +84,18 @@ def layout(out_path, lang, title, desc, body, alt=None):
         label = "Español" if alt_lang == "es" else "English"
         lang_switch = f'<a href="{rel(out_path, alt_path)}" hreflang="{alt_lang}">{label}</a>'
     home = rel(out_path, "index.html" if lang == "en" else "es/index.html")
-    nav_ref = "Reference" if lang == "en" else "Referencia"
+    nav_ref = "Reference" if lang == "en" else "Texto de la habilidad"
     nav_ex = "Examples" if lang == "en" else "Ejemplos"
     nav_help = "Contribute" if lang == "en" else "Colaborar"
     disclaimer = (
         "Not legal advice. Drafts for review by an abogado colegiado. Always check the consolidated text on BOE."
         if lang == "en"
         else "No constituye asesoramiento jurídico. Borradores para revisión por un abogado colegiado. Comprueba siempre el texto consolidado en el BOE."
+    )
+    credits = (
+        "MIT · Based on legal-super-skill by get-zeked"
+        if lang == "en"
+        else "Licencia MIT · Basada en legal-super-skill de get-zeked"
     )
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -117,7 +130,7 @@ def layout(out_path, lang, title, desc, body, alt=None):
 </main>
 <footer>
   <p>{disclaimer}</p>
-  <p><a href="{REPO}">github.com/tsu007/legal-spain-super-skill</a> · MIT · Based on legal-super-skill by get-zeked</p>
+  <p><a href="{REPO}">github.com/tsu007/legal-spain-super-skill</a> · {credits}</p>
 </footer>
 </body>
 </html>
@@ -164,19 +177,33 @@ def main():
     )
     urls.append(out)
 
-    # Examples
+    # Examples, in English and Spanish
     (OUT / "examples").mkdir()
+    (OUT / "es/examples").mkdir(parents=True, exist_ok=True)
     for slug, title in EXAMPLES.items():
-        src = ROOT / "examples" / f"{slug}.md"
-        body = render_md(src.read_text())
+        has_es = slug in EXAMPLES_ES
+        body = render_md((ROOT / "examples" / f"{slug}.md").read_text())
         edit = f'<p class="note"><a href="{REPO}/blob/main/examples/{slug}.md">View or edit this example on GitHub</a></p>'
         out = f"examples/{slug}.html"
         (OUT / out).write_text(
             layout(out, "en", f"{title} — Legal Super-Skill (Spain)",
                    f"{title}. Fictional example of the output of a Claude skill for Spanish and EU law.",
-                   f'<article class="doc">{body}{edit}</article>')
+                   f'<article class="doc">{body}{edit}</article>',
+                   ("es", f"es/examples/{slug}.html") if has_es else None)
         )
         urls.append(out)
+        if has_es:
+            title_es = EXAMPLES_ES[slug]
+            body = render_md((ROOT / "examples/es" / f"{slug}.md").read_text())
+            edit = f'<p class="note"><a href="{REPO}/blob/main/examples/es/{slug}.md">Ver o editar este ejemplo en GitHub</a></p>'
+            out = f"es/examples/{slug}.html"
+            (OUT / out).write_text(
+                layout(out, "es", f"{title_es} — Legal Super-Skill (España)",
+                       f"{title_es}. Ejemplo ficticio de los resultados de una habilidad de Claude para Derecho español y de la UE.",
+                       f'<article class="doc">{body}{edit}</article>',
+                       ("en", f"examples/{slug}.html"))
+            )
+            urls.append(out)
 
     # SEO files
     today = date.today().isoformat()
