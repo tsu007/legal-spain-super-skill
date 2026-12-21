@@ -28,6 +28,10 @@ Legal content is only as good as its sources:
 - Do not include real client data, real names or confidential documents.
 - Explain in the pull request what changed and why, with the source.
 
+## Code of Conduct
+
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md). Discussions should stay respectful and focused on sources.
+
 ## Review
 
 Changes are reviewed before merging. Substantive legal changes may stay open for comments for a few days so others can weigh in.

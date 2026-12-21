@@ -1,0 +1,22 @@
+# Changelog
+
+All notable changes to this skill are listed here. Dates are in YYYY-MM-DD format.
+
+## [2.0-es] — 2026-12-21
+
+First release of the Spanish adaptation, based on `legal-super-skill` v1.0 by get-zeked.
+
+### Changed
+- Spanish and EU law set as the default framework.
+- US concepts replaced with Spanish equivalents: consequential damages, work for hire, attorney-client privilege, litigation hold, subpoena, jury and class action waivers, attorneys' fees.
+- RGPD response deadline corrected to one month (+2 months), instead of "30 days (+60)".
+- Risk matrix: a correction rule makes any Severity 5 or criminal exposure risk at least ORANGE.
+- Vendor-specific tool references replaced with official Spanish and EU sources.
+
+### Added
+- LOPDGDD and AEPD practice: bloqueo, Spanish DPO list, minors at 14, repeated access, video surveillance, LSSI and cookies, Robinson list, workplace digital rights.
+- Contract rules: art. 1102 CC, cláusula penal, LPI assignment rules, Ley 3/2004, art. 156 TRLC, Ley 12/1992, MASC (LO 1/2025), DORA, Data Act, AI Act.
+- NDA triage under Ley 1/2019 de Secretos Empresariales.
+- Compliance: Ley 2/2023 whistleblowing, art. 31 bis CP, AML, equality, NIS2.
+- Spanish-language templates and model clauses.
+- Spanish/English glossary and a table of Spanish authorities.

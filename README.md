@@ -1,10 +1,44 @@
-# Legal Super-Skill — Spain (España)
+<div align="center">
 
-A [Claude](https://claude.com) skill for in-house legal teams and lawyers working under **Spanish and EU law**.
+# ⚖️ Legal Super-Skill — Spain (España)
 
-*Skill para Claude orientada a asesorías jurídicas y abogados que trabajan con Derecho español y de la UE. Se aceptan correcciones y comentarios en español o en inglés.*
+**A Claude skill for legal work under Spanish and EU law**
+*Contracts · NDAs · RGPD + LOPDGDD · AEPD practice · Compliance · Spanish templates*
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Claude Skill](https://img.shields.io/badge/Claude-Skill-D97757)](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview)
+[![Spanish law](https://img.shields.io/badge/Derecho-espa%C3%B1ol%20%2B%20UE-C60B1E)](#what-it-covers)
+[![Open points](https://img.shields.io/github/issues/tsu007/legal-spain-super-skill/verificar?label=points%20to%20verify&color=FBCA04)](https://github.com/tsu007/legal-spain-super-skill/issues?q=is%3Aissue+is%3Aopen+label%3Averificar)
+[![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+**English** · [Español](README.es.md)
+
+</div>
 
 > **This is not legal advice.** The skill produces drafts for review by an *abogado colegiado*. Spanish law changes often: always check the consolidated text on [BOE](https://www.boe.es/buscar/legislacion.php) before relying on any citation.
+
+## Contents
+
+- [Why this skill](#why-this-skill)
+- [What it covers](#what-it-covers)
+- [Install](#install)
+- [Example prompts](#example-prompts)
+- [Example outputs](#example-outputs)
+- [Help wanted](#help-wanted-corrections-comments-and-collaboration)
+- [Credits and licence](#credits-and-licence)
+
+## Why this skill
+
+Most legal AI prompts and skills assume US law. Applied to a Spanish contract, they suggest "consequential damages" exclusions, "work for hire" clauses, jury waivers or a US-style litigation hold, none of which work under Spanish law. This skill sets **Spanish and EU law as the default** and tells Claude what to use instead:
+
+| US concept | What the skill uses for Spain |
+|---|---|
+| Consequential damages | *Daño emergente* and *lucro cesante* (art. 1106 CC); no exclusion of *dolo* (art. 1102 CC) |
+| Work for hire | Written assignment of exploitation rights under the LPI (arts. 43, 45, 51, 97) |
+| Attorney-client privilege | *Secreto profesional*, with the *Akzo Nobel* limit for in-house counsel |
+| Subpoena / litigation hold | Court or administrative orders (*requerimientos*) and a preservation notice that respects employees' digital rights |
+| "Delete on request" | Erasure with *bloqueo* (art. 32 LOPDGDD) |
+| File suit directly | A MASC attempt first (LO 1/2025) |
 
 ## What it covers
 
@@ -18,24 +52,44 @@ The main text is in English. Templates and model clauses are in Spanish.
 
 ## Install
 
-Copy `SKILL.md` into a folder named `legal-spain-super-skill` in your Claude skills directory:
+**Claude Code** (all projects):
 
 ```bash
 mkdir -p ~/.claude/skills/legal-spain-super-skill
 curl -L -o ~/.claude/skills/legal-spain-super-skill/SKILL.md https://raw.githubusercontent.com/tsu007/legal-spain-super-skill/main/SKILL.md
 ```
 
-To use it in a single project instead, put it in `.claude/skills/legal-spain-super-skill/SKILL.md` inside the project. For Claude.ai, upload the folder as a skill in your settings.
+**One project only:** put the file at `.claude/skills/legal-spain-super-skill/SKILL.md` inside the project.
+
+**Claude.ai:** download [`SKILL.md`](SKILL.md), put it in a folder named `legal-spain-super-skill`, zip the folder and upload it as a custom skill in Claude.ai's settings.
+
+Claude loads the skill on its own when a request involves Spanish legal work, or you can ask for it by name.
+
+## Example prompts
+
+- "Revisa este contrato SaaS desde el lado del cliente y propón redlines." / "Review this SaaS contract from the customer side and propose redlines."
+- "Clasifica este NDA en verde, amarillo o rojo."
+- "Un cliente pide la supresión de sus datos. Prepara la respuesta con bloqueo."
+- "We had a ransomware incident this morning. What do we notify, to whom, and by when?"
+- "Prepara la nota para la reunión con la AEPD del jueves."
+- "Evalúa el riesgo de no tener canal de denuncias con 60 empleados."
+
+## Example outputs
+
+The [`examples/`](examples/) folder shows what the skill produces, using fictional companies:
+
+- [NDA triage](examples/nda-triage.md): a counterparty NDA classified RED, with the reasons and redlines
+- [Erasure request with bloqueo](examples/erasure-request.md): intake log, deadline calculation and the response letter
 
 ## Help wanted: corrections, comments and collaboration
 
 This skill gets better with review from people who practise Spanish law. All kinds of help are welcome:
 
-- **Corrections:** a wrong article number, an outdated rule, a deadline that has changed. [Open a correction](../../issues/new?template=correction.yml).
-- **Suggestions:** missing topics, better templates, sector-specific rules (health, finance, public sector, foral law). [Open a suggestion](../../issues/new?template=suggestion.yml).
+- **Corrections:** a wrong article number, an outdated rule, a deadline that has changed. [Open a correction](https://github.com/tsu007/legal-spain-super-skill/issues/new?template=correction.yml).
+- **Suggestions:** missing topics, better templates, sector-specific rules (health, finance, public sector, foral law). [Open a suggestion](https://github.com/tsu007/legal-spain-super-skill/issues/new?template=suggestion.yml).
 - **Pull requests:** direct edits to `SKILL.md`. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Every correction needs a **primary source**: BOE, EUR-Lex, CENDOJ, CURIA or the AEPD.
+Every correction needs a **primary source**: BOE, EUR-Lex, CENDOJ, CURIA or the AEPD. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ### Open points to verify
 
@@ -58,4 +112,4 @@ These items were changing when the skill was written and are marked **[verificar
 
 ## Credits and licence
 
-Based on `legal-super-skill` v1.0 by [get-zeked](https://github.com/get-zeked) (MIT), rewritten for Spanish and EU law. Released under the [MIT licence](LICENSE).
+Based on `legal-super-skill` v1.0 by [get-zeked](https://github.com/get-zeked) (MIT), rewritten for Spanish and EU law. Released under the [MIT licence](LICENSE). Changes are listed in the [CHANGELOG](CHANGELOG.md). To cite it, use the "Cite this repository" button ([CITATION.cff](CITATION.cff)).

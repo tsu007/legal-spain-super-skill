@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or reference this skill, please cite it as below."
+title: "Legal Super-Skill — Spain (España): a Claude skill for legal work under Spanish and EU law"
+type: software
+authors:
+  - alias: tsu007
+  - alias: get-zeked
+version: "2.0-es"
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/tsu007/legal-spain-super-skill"
+keywords:
+  - claude-skill
+  - spanish law
+  - derecho español
+  - RGPD
+  - LOPDGDD
+  - GDPR
+  - legal operations
