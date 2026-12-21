@@ -7,6 +7,7 @@ Sources:
   site/pages/*.html   page bodies (landing pages, hand-written)
   site/style.css      shared stylesheet
   SKILL.md            rendered as the full reference page
+  docs/SKILL.es.md    Spanish translation of SKILL.md, rendered at es/skill/
   examples/*.md       rendered as example pages
 """
 
@@ -118,7 +119,7 @@ def layout(out_path, lang, title, desc, body, alt=None):
 <header class="top">
   <a class="brand" href="{home}">⚖️ Legal Super-Skill <span>España</span></a>
   <nav>
-    <a href="{rel(out_path, 'skill/index.html')}">{nav_ref}</a>
+    <a href="{rel(out_path, 'skill/index.html' if lang == 'en' else 'es/skill/index.html')}">{nav_ref}</a>
     <a href="{home}#examples">{nav_ex}</a>
     <a href="{home}#contribute">{nav_help}</a>
     <a href="{REPO}">GitHub</a>
@@ -137,8 +138,26 @@ def layout(out_path, lang, title, desc, body, alt=None):
 """
 
 
+LIST_ITEM = re.compile(r"^\s*(?:[-*+]|\d+\.)\s")
+
+
+def space_lists(text: str) -> str:
+    """Python-Markdown needs a blank line before a list; GitHub does not."""
+    out, fenced, prev = [], False, ""
+    for line in text.split("\n"):
+        if line.startswith("```"):
+            fenced = not fenced
+        elif (not fenced and LIST_ITEM.match(line) and prev.strip()
+              and not LIST_ITEM.match(prev) and not prev.startswith(("  ", ">", "|"))):
+            out.append("")
+        out.append(line)
+        prev = line
+    return "\n".join(out)
+
+
 def render_md(text: str) -> str:
     text = re.sub(r"^---\n.*?\n---\n", "", text, count=1, flags=re.S)  # drop front matter
+    text = space_lists(text)
     md = markdown.Markdown(extensions=MD_EXT)
     return md.convert(text)
 
@@ -173,7 +192,26 @@ def main():
     (OUT / out).write_text(
         layout(out, "en", "Full reference — Legal Super-Skill (Spain)",
                "The complete Claude skill for Spanish and EU legal work: contracts, NDAs, RGPD + LOPDGDD, compliance, templates and checklists.",
-               f'<article class="doc">{intro}{skill_html}</article>')
+               f'<article class="doc">{intro}{skill_html}</article>',
+               ("es", "es/skill/index.html"))
+    )
+    urls.append(out)
+
+    # Spanish translation of the reference
+    es_md = (ROOT / "docs/SKILL.es.md").read_text()
+    es_md = es_md.replace("](../SKILL.md)", f"]({REPO}/blob/main/SKILL.md)")
+    intro = (
+        '<p class="note">Traducción de consulta de <code>SKILL.md</code>. '
+        f'<a href="{REPO}/blob/main/docs/SKILL.es.md">Ver o editar en GitHub</a> · '
+        f'<a href="{rel("es/skill/index.html", "skill/index.html")}">versión original en inglés</a>.</p>'
+    )
+    out = "es/skill/index.html"
+    (OUT / "es/skill").mkdir(parents=True)
+    (OUT / out).write_text(
+        layout(out, "es", "Texto completo de la habilidad — Legal Super-Skill (España)",
+               "Traducción al español de la habilidad de Claude para Derecho español y de la UE: contratos, acuerdos de confidencialidad, RGPD + LOPDGDD, cumplimiento normativo, plantillas y listas de comprobación.",
+               f'<article class="doc">{intro}{render_md(es_md)}</article>',
+               ("en", "skill/index.html"))
     )
     urls.append(out)
 

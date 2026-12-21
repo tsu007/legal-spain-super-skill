@@ -246,8 +246,8 @@ Outside the acceptable range, contrary to a mandatory rule, or a material risk.
 | Cláusula | Clasificación | Problema | Prioridad |
 |---|---|---|---|
 
-### Redlines
-[Formato §2.4 — primero Nivel 1]
+### Propuestas de redacción
+[Formato §2.4 — primero el nivel 1]
 
 ### Próximos pasos
 1. [Acción — responsable — fecha]
@@ -359,7 +359,7 @@ Outside the acceptable range, contrary to a mandatory rule, or a material risk.
 ### 3.5 NDA Triage Output Template
 
 ```
-## Triaje de NDA
+## Clasificación de acuerdo de confidencialidad
 
 **Acuerdo**: [—]   **Contraparte**: [denominación, CIF]
 **Finalidad**: [—]   **Fecha**: [—]
@@ -369,10 +369,10 @@ Outside the acceptable range, contrary to a mandatory rule, or a material risk.
 [Criterios cumplidos o incumplidos, con referencia a §3.2]
 
 ### Incidencias
-| # | Incidencia | Gravedad | Posición estándar | Redline propuesto |
+| # | Incidencia | Gravedad | Posición estándar | Redacción propuesta |
 |---|---|---|---|---|
 
-### Ruta recomendada
+### Cauce recomendado
 [Siguiente paso, persona o rol, plazo]
 
 ### ¿Contrapropuesta con modelo propio?
@@ -1195,7 +1195,7 @@ If a source cannot be checked, say so explicitly in the output instead of carryi
 ### 10.4 Internal FAQ Template
 
 ```
-## FAQ: [pregunta tal y como la formula el negocio]
+## Pregunta frecuente: [pregunta tal y como la formula el negocio]
 **Respuesta corta**: [1–2 frases]
 **Explicación**: [3–5 frases: norma, razón, aplicación]
 **Escenarios**:
@@ -1241,7 +1241,7 @@ If a source cannot be checked, say so explicitly in the output instead of carryi
 **Fechas**: [—]  **Abogado responsable**: [—]  **Resultado**: [—]
 ### Qué funcionó bien
 ### Qué mejorar
-### Cambios en modelos o playbook
+### Cambios en modelos o guía de negociación
 ### Novedades normativas o jurisprudenciales a seguir
 ### Necesidades de formación
 ### Precedentes reutilizables (cláusulas, argumentos, resoluciones citadas)
@@ -1263,7 +1263,7 @@ If a source cannot be checked, say so explicitly in the output instead of carryi
 ### Métricas (opcional)
 | Métrica | Esta semana | Anterior | Tendencia |
 |---|---|---|---|
-| NDA revisados | | | |
+| Acuerdos de confidencialidad revisados | | | |
 | Contratos cerrados | | | |
 | Solicitudes de derechos resueltas | | | |
 | Riesgos abiertos | | | |
@@ -1346,7 +1346,7 @@ Risk identified
 | Document | Convention | Location |
 |---|---|---|
 | Contract review | `[AAAA-MM-DD] [Contraparte] [Tipo] Revision.pdf` | `/Legal/Contratos/Revisiones/` |
-| NDA | `[AAAA-MM-DD] [Contraparte] NDA [V/A/R].pdf` | `/Legal/NDA/Triaje/` |
+| NDA | `[AAAA-MM-DD] [Contraparte] Confidencialidad [V/A/R].pdf` | `/Legal/Confidencialidad/Clasificacion/` |
 | Risk | `[AAAA-MM-DD] [Asunto] Evaluacion Riesgo.pdf` | `/Legal/Riesgos/` |
 | Briefing | `[AAAA-MM-DD] [Reunion] Nota.pdf` | `/Legal/Reuniones/Notas/` |
 | Actions | `[AAAA-MM-DD] [Reunion] Acciones.pdf` | `/Legal/Reuniones/Acciones/` |

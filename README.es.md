@@ -42,6 +42,8 @@ La mayoría de las instrucciones jurídicas para IA parten del Derecho estadouni
 
 Las instrucciones internas de la habilidad están en inglés. Las plantillas, las cláusulas modelo y los términos jurídicos españoles están en español, y Claude responde en el idioma del usuario.
 
+**Texto completo en español:** hay una traducción de consulta de toda la habilidad en [`docs/SKILL.es.md`](docs/SKILL.es.md), también en la [web](https://tsu007.github.io/legal-spain-super-skill/es/skill/). Sirve para leerla y revisarla; Claude sigue el original en inglés, que prevalece si hay diferencias.
+
 ## Instalación
 
 **Claude Code, como complemento** (*plugin*, recomendado). En una sesión de Claude Code:

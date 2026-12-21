@@ -48,7 +48,7 @@ Most legal AI prompts and skills assume US law. Applied to a Spanish contract, t
 - **Compliance:** whistleblowing (Ley 2/2023), criminal compliance (art. 31 bis CP), AML, equality, DORA, NIS2, Data Act, AI Act
 - **Risk assessment, meeting briefings, internal communications**, and Spanish-language templates for data subjects, counterparties and authorities
 
-The main text is in English. Templates and model clauses are in Spanish.
+The main text is in English. Templates and model clauses are in Spanish. A Spanish translation of the whole skill, for reading and review, is in [`docs/SKILL.es.md`](docs/SKILL.es.md) and on the [website](https://tsu007.github.io/legal-spain-super-skill/es/skill/); `SKILL.md` prevails if they differ.
 
 ## Install
 

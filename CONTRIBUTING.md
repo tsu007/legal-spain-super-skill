@@ -25,6 +25,7 @@ Legal content is only as good as its sources:
 - Keep one topic per pull request, so each change can be reviewed on its own.
 - Follow the existing structure: checklists, tables, and templates in Spanish.
 - Keep the main text in English and templates and model clauses in Spanish.
+- If you change `SKILL.md`, make the same change in the Spanish translation, `docs/SKILL.es.md`, or say in the pull request that it still needs to be done. `SKILL.md` prevails if the two differ.
 - Do not include real client data, real names or confidential documents.
 - Explain in the pull request what changed and why, with the source.
 
