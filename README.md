@@ -11,7 +11,7 @@
 [![Open points](https://img.shields.io/github/issues/tsu007/legal-spain-super-skill/verificar?label=points%20to%20verify&color=FBCA04)](https://github.com/tsu007/legal-spain-super-skill/issues?q=is%3Aissue+is%3Aopen+label%3Averificar)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-**English** · [Español](README.es.md)
+**English** · [Español](README.es.md) · 🌐 [Website](https://tsu007.github.io/legal-spain-super-skill/)
 
 </div>
 
@@ -52,7 +52,16 @@ The main text is in English. Templates and model clauses are in Spanish.
 
 ## Install
 
-**Claude Code** (all projects):
+**Claude Code, as a plugin** (recommended). In a Claude Code session:
+
+```text
+/plugin marketplace add tsu007/legal-spain-super-skill
+/plugin install legal-spain-super-skill@legal-spain-super-skill
+```
+
+To update later: `/plugin marketplace update legal-spain-super-skill`.
+
+**Claude Code, as a plain skill** (all projects):
 
 ```bash
 mkdir -p ~/.claude/skills/legal-spain-super-skill
@@ -76,10 +85,13 @@ Claude loads the skill on its own when a request involves Spanish legal work, or
 
 ## Example outputs
 
-The [`examples/`](examples/) folder shows what the skill produces, using fictional companies:
+The [`examples/`](examples/) folder shows what the skill produces, using fictional companies. They are also on the [website](https://tsu007.github.io/legal-spain-super-skill/#examples).
 
+- [SaaS contract review](examples/contract-review.md): customer side, three Tier 1 redlines in Spanish and next steps
 - [NDA triage](examples/nda-triage.md): a counterparty NDA classified RED, with the reasons and redlines
+- [Ransomware incident](examples/breach-response.md): what to notify, to whom and by when
 - [Erasure request with bloqueo](examples/erasure-request.md): intake log, deadline calculation and the response letter
+- [Risk memo](examples/risk-memo.md): no whistleblowing channel with 60 employees
 
 ## Help wanted: corrections, comments and collaboration
 
@@ -88,6 +100,7 @@ This skill gets better with review from people who practise Spanish law. All kin
 - **Corrections:** a wrong article number, an outdated rule, a deadline that has changed. [Open a correction](https://github.com/tsu007/legal-spain-super-skill/issues/new?template=correction.yml).
 - **Suggestions:** missing topics, better templates, sector-specific rules (health, finance, public sector, foral law). [Open a suggestion](https://github.com/tsu007/legal-spain-super-skill/issues/new?template=suggestion.yml).
 - **Pull requests:** direct edits to `SKILL.md`. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Questions and ideas:** use [Discussions](https://github.com/tsu007/legal-spain-super-skill/discussions).
 
 Every correction needs a **primary source**: BOE, EUR-Lex, CENDOJ, CURIA or the AEPD. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 

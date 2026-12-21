@@ -10,7 +10,7 @@ on:
   pull_request:
     paths:
       - "**/*.md"
-      - "docs/**"
+      - "site/**"
 
 permissions:
   contents: read
@@ -33,7 +33,7 @@ jobs:
             --timeout 30
             --accept 200..=299,403,429
             --exclude-path CODE_OF_CONDUCT.md
-            "**/*.md" "docs/**/*.html"
+            "**/*.md" "site/**/*.html"
           output: ./lychee/out.md
           fail: false
 

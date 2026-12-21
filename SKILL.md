@@ -1461,23 +1461,23 @@ CONSIDER: complex disputes, employment, data incidents, IP, insurance
 
 | Area | Authority | Website |
 |---|---|---|
-| Data protection (Spain) | Agencia Española de Protección de Datos (AEPD) | aepd.es |
-| Data protection (Catalonia) | Autoritat Catalana de Protecció de Dades (APDCAT) | apdcat.cat |
-| Data protection (Basque Country) | Autoridad Vasca de Protección de Datos (AVPD) | avpd.eus |
-| Data protection (Andalusia) | Consejo de Transparencia y Protección de Datos de Andalucía | ctpdandalucia.es |
-| Data protection (EU) | European Data Protection Board (EDPB) | edpb.europa.eu |
-| Competition, DSA | Comisión Nacional de los Mercados y la Competencia (CNMC) | cnmc.es |
-| AI | Agencia Española de Supervisión de la Inteligencia Artificial (AESIA) | aesia.digital.gob.es |
+| Data protection (Spain) | Agencia Española de Protección de Datos (AEPD) | [aepd.es](https://aepd.es) |
+| Data protection (Catalonia) | Autoritat Catalana de Protecció de Dades (APDCAT) | [apdcat.gencat.cat](https://apdcat.gencat.cat) |
+| Data protection (Basque Country) | Autoridad Vasca de Protección de Datos (AVPD) | [avpd.eus](https://avpd.eus) |
+| Data protection (Andalusia) | Consejo de Transparencia y Protección de Datos de Andalucía | [ctpdandalucia.es](https://ctpdandalucia.es) |
+| Data protection (EU) | European Data Protection Board (EDPB) | [edpb.europa.eu](https://edpb.europa.eu) |
+| Competition, DSA | Comisión Nacional de los Mercados y la Competencia (CNMC) | [cnmc.es](https://cnmc.es) |
+| AI | Agencia Española de Supervisión de la Inteligencia Artificial (AESIA) | [aesia.digital.gob.es](https://aesia.digital.gob.es) |
 | Whistleblower protection | Autoridad Independiente de Protección del Informante (A.A.I.) | [verificar web] |
-| Securities | Comisión Nacional del Mercado de Valores (CNMV) | cnmv.es |
-| Banking | Banco de España | bde.es |
-| Insurance | Dirección General de Seguros y Fondos de Pensiones (DGSFP) | dgsfp.mineco.gob.es |
-| AML | SEPBLAC | sepblac.es |
-| Cybersecurity (private sector) | INCIBE-CERT | incibe.es |
-| Cybersecurity (public sector) | CCN-CERT | ccn-cert.cni.es |
-| Consumers | Ministry responsible for consumer affairs and regional consumer authorities | consumo.gob.es |
-| Official gazette | Boletín Oficial del Estado | boe.es |
-| Case law | CENDOJ (Consejo General del Poder Judicial) | poderjudicial.es |
+| Securities | Comisión Nacional del Mercado de Valores (CNMV) | [cnmv.es](https://cnmv.es) |
+| Banking | Banco de España | [bde.es](https://bde.es) |
+| Insurance | Dirección General de Seguros y Fondos de Pensiones (DGSFP) | [dgsfp.mineco.gob.es](https://dgsfp.mineco.gob.es) |
+| AML | SEPBLAC | [sepblac.es](https://sepblac.es) |
+| Cybersecurity (private sector) | INCIBE-CERT | [incibe.es](https://incibe.es) |
+| Cybersecurity (public sector) | CCN-CERT | [ccn-cert.cni.es](https://ccn-cert.cni.es) |
+| Consumers | Ministry responsible for consumer affairs and regional consumer authorities | [consumo.gob.es](https://consumo.gob.es) |
+| Official gazette | Boletín Oficial del Estado | [boe.es](https://boe.es) |
+| Case law | CENDOJ (Consejo General del Poder Judicial) | [poderjudicial.es](https://poderjudicial.es) |
 
 ---
 

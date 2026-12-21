@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "legal-spain-super-skill",
+  "description": "Claude skill for legal work under Spanish and EU law: contracts, NDAs, RGPD + LOPDGDD, AEPD practice and compliance.",
+  "owner": {
+    "name": "tsu007",
+    "url": "https://github.com/tsu007"
+  },
+  "plugins": [
+    {
+      "name": "legal-spain-super-skill",
+      "source": "./",
+      "description": "Legal operations under Spanish and EU law: contract review, NDA triage, RGPD + LOPDGDD, compliance, risk memos and Spanish templates.",
+      "version": "2.0.0",
+      "category": "legal",
+      "tags": ["legal", "spain", "gdpr", "rgpd", "lopdgdd", "compliance", "contracts"]
+    }
+  ]
+}

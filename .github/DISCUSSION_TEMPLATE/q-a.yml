@@ -1,0 +1,22 @@
+title: "[Pregunta] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask about installing or using the skill. Do not include client data or confidential information.
+        Pregunta sobre la instalación o el uso de la skill. No incluyas datos de clientes ni información confidencial.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question / Pregunta
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where do you use Claude? / ¿Dónde usas Claude?
+      options:
+        - Claude Code
+        - Claude.ai
+        - Claude API / Agent SDK
+        - Other / Otro

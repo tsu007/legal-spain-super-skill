@@ -1,0 +1,72 @@
+<section class="hero">
+  <h1>A Claude skill for legal work under Spanish and EU law</h1>
+  <p class="lead">Contract review, NDA triage, RGPD + LOPDGDD, AEPD practice, compliance and Spanish templates. Free and open source, and improved by lawyers who review it.</p>
+  <div class="cta">
+    <a class="btn primary" href="#install">Install</a>
+    <a class="btn ghost" href="#examples">See examples</a>
+    <a class="btn ghost" href="https://github.com/tsu007/legal-spain-super-skill">View on GitHub</a>
+  </div>
+  <p class="warn"><strong>Not legal advice.</strong> The skill produces drafts for review by an <em>abogado colegiado</em>. Spanish law changes often: always check the consolidated text on <a href="https://www.boe.es/buscar/legislacion.php">BOE</a>.</p>
+</section>
+
+<section>
+  <h2>Why this skill</h2>
+  <p>Most legal AI prompts assume US law. Applied to a Spanish contract, they suggest clauses that do not work here. This skill makes Spanish and EU law the default and tells Claude what to use instead.</p>
+  <table>
+    <thead><tr><th>US concept</th><th>What the skill uses for Spain</th></tr></thead>
+    <tbody>
+      <tr><td>Consequential damages</td><td><em>Daño emergente</em> and <em>lucro cesante</em> (art. 1106 CC); no exclusion of <em>dolo</em> (art. 1102 CC)</td></tr>
+      <tr><td>Work for hire</td><td>Written assignment of exploitation rights under the LPI (arts. 43, 45, 51, 97)</td></tr>
+      <tr><td>Attorney-client privilege</td><td><em>Secreto profesional</em>, with the <em>Akzo Nobel</em> limit for in-house counsel</td></tr>
+      <tr><td>Subpoena / litigation hold</td><td>Court or administrative orders and a preservation notice that respects employees' digital rights</td></tr>
+      <tr><td>"Delete on request"</td><td>Erasure with <em>bloqueo</em> (art. 32 LOPDGDD)</td></tr>
+      <tr><td>File suit directly</td><td>A MASC attempt first (LO 1/2025)</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>What it covers</h2>
+  <div class="grid">
+    <div class="card"><h3>Contracts</h3><p>Review and redlines under the Código Civil and Código de Comercio: liability caps, cláusula penal, IP assignment, Ley 3/2004, insolvency, MASC, model clauses in Spanish.</p></div>
+    <div class="card"><h3>NDAs</h3><p>GREEN / YELLOW / RED triage under Ley 1/2019 de Secretos Empresariales, with routing and counterproposals.</p></div>
+    <div class="card"><h3>Data protection</h3><p>RGPD + LOPDGDD and AEPD practice: rights with bloqueo, DPO duties, breaches in 72 h, LSSI and cookies, workplace digital rights.</p></div>
+    <div class="card"><h3>Compliance</h3><p>Whistleblowing (Ley 2/2023), criminal compliance (art. 31 bis CP), AML, equality, DORA, NIS2, Data Act, AI Act.</p></div>
+    <div class="card"><h3>Risk and meetings</h3><p>Severity × likelihood matrix, risk memos and registers, meeting briefs and action tracking.</p></div>
+    <div class="card"><h3>Templates in Spanish</h3><p>Letters to data subjects, counterparties and authorities, breach notices, preservation notices.</p></div>
+  </div>
+  <p><a href="skill/">Read the full reference →</a></p>
+</section>
+
+<section id="install">
+  <h2>Install</h2>
+  <p><strong>Claude Code, as a plugin</strong> (recommended). In a Claude Code session:</p>
+  <pre><code>/plugin marketplace add tsu007/legal-spain-super-skill
+/plugin install legal-spain-super-skill@legal-spain-super-skill</code></pre>
+  <p><strong>Claude Code, as a plain skill:</strong></p>
+  <pre><code>mkdir -p ~/.claude/skills/legal-spain-super-skill
+curl -L -o ~/.claude/skills/legal-spain-super-skill/SKILL.md https://raw.githubusercontent.com/tsu007/legal-spain-super-skill/main/SKILL.md</code></pre>
+  <p><strong>Claude.ai:</strong> download <a href="https://github.com/tsu007/legal-spain-super-skill/blob/main/SKILL.md">SKILL.md</a>, put it in a folder named <code>legal-spain-super-skill</code>, zip the folder and upload it as a custom skill in Claude.ai's settings.</p>
+</section>
+
+<section id="examples">
+  <h2>Examples</h2>
+  <p>Fictional cases that show what the skill produces.</p>
+  <div class="grid">
+    <a class="card" href="examples/contract-review.html"><h3>SaaS contract review</h3><p>Customer side, three Tier 1 redlines in Spanish, next steps.</p></a>
+    <a class="card" href="examples/nda-triage.html"><h3>NDA triage</h3><p>A counterparty NDA classified RED, with reasons and redlines.</p></a>
+    <a class="card" href="examples/breach-response.html"><h3>Ransomware incident</h3><p>What to notify, to whom and by when, with the 72-hour clock.</p></a>
+    <a class="card" href="examples/erasure-request.html"><h3>Erasure with bloqueo</h3><p>Intake log, deadline, what to erase, block or keep, and the letter.</p></a>
+    <a class="card" href="examples/risk-memo.html"><h3>Risk memo</h3><p>No whistleblowing channel with 60 employees: score, options, plan.</p></a>
+  </div>
+</section>
+
+<section id="contribute">
+  <h2>Help improve it</h2>
+  <p>The skill gets better with review from people who practise Spanish law. Corrections, comments and collaboration are welcome, in Spanish or English.</p>
+  <div class="grid">
+    <a class="card" href="https://github.com/tsu007/legal-spain-super-skill/issues?q=is%3Aissue+is%3Aopen+label%3Averificar"><h3>Check an open point</h3><p>Points marked [verificar] each have an issue. A comment with a primary source is enough.</p></a>
+    <a class="card" href="https://github.com/tsu007/legal-spain-super-skill/issues/new?template=correction.yml"><h3>Report a correction</h3><p>A wrong article, an outdated rule, a changed deadline.</p></a>
+    <a class="card" href="https://github.com/tsu007/legal-spain-super-skill/blob/main/CONTRIBUTING.md"><h3>Contribute directly</h3><p>Edit the skill with a pull request. Every change needs a primary source.</p></a>
+  </div>
+</section>

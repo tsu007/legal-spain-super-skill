@@ -11,7 +11,7 @@
 [![Puntos por verificar](https://img.shields.io/github/issues/tsu007/legal-spain-super-skill/verificar?label=puntos%20por%20verificar&color=FBCA04)](https://github.com/tsu007/legal-spain-super-skill/issues?q=is%3Aissue+is%3Aopen+label%3Averificar)
 [![Se aceptan colaboraciones](https://img.shields.io/badge/colaboraciones-bienvenidas-brightgreen.svg)](CONTRIBUTING.md)
 
-[English](README.md) · **Español**
+[English](README.md) · **Español** · 🌐 [Web](https://tsu007.github.io/legal-spain-super-skill/es/)
 
 </div>
 
@@ -42,7 +42,16 @@ El texto principal está en inglés. Las plantillas y cláusulas modelo, en espa
 
 ## Instalación
 
-**Claude Code** (todos los proyectos):
+**Claude Code, como plugin** (recomendado). En una sesión de Claude Code:
+
+```text
+/plugin marketplace add tsu007/legal-spain-super-skill
+/plugin install legal-spain-super-skill@legal-spain-super-skill
+```
+
+Para actualizar más adelante: `/plugin marketplace update legal-spain-super-skill`.
+
+**Claude Code, como skill** (todos los proyectos):
 
 ```bash
 mkdir -p ~/.claude/skills/legal-spain-super-skill
@@ -66,10 +75,13 @@ Claude carga la skill automáticamente cuando una petición trata de trabajo jur
 
 ## Ejemplos de resultados
 
-La carpeta [`examples/`](examples/) muestra lo que produce la skill, con empresas ficticias:
+La carpeta [`examples/`](examples/) muestra lo que produce la skill, con empresas ficticias. También están en la [web](https://tsu007.github.io/legal-spain-super-skill/es/#examples).
 
+- [Revisión de contrato SaaS](examples/contract-review.md): lado cliente, tres redlines imprescindibles en español y próximos pasos
 - [Triaje de un NDA](examples/nda-triage.md): un NDA de la contraparte clasificado en ROJO, con motivos y redlines
+- [Incidente de ransomware](examples/breach-response.md): qué notificar, a quién y en qué plazo
 - [Solicitud de supresión con bloqueo](examples/erasure-request.md): registro, cálculo del plazo y carta de respuesta
+- [Evaluación de riesgo](examples/risk-memo.md): sin canal de denuncias con 60 empleados
 
 ## Se buscan colaboraciones: correcciones, comentarios y mejoras
 
@@ -78,6 +90,7 @@ La skill mejora con la revisión de profesionales del Derecho español. Toda ayu
 - **Correcciones:** un artículo mal citado, una norma desactualizada, un plazo que ha cambiado. [Abrir una corrección](https://github.com/tsu007/legal-spain-super-skill/issues/new?template=correction.yml).
 - **Sugerencias:** temas que faltan, mejores plantillas, normas sectoriales (sanidad, finanzas, sector público, Derecho foral). [Abrir una sugerencia](https://github.com/tsu007/legal-spain-super-skill/issues/new?template=suggestion.yml).
 - **Pull requests:** cambios directos en `SKILL.md`. Consulta [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Preguntas e ideas:** usa [Discussions](https://github.com/tsu007/legal-spain-super-skill/discussions).
 
 Cada corrección debe apoyarse en una **fuente primaria**: BOE, EUR-Lex, CENDOJ, CURIA o la AEPD. Sigue el [Código de Conducta](CODE_OF_CONDUCT.md).
 

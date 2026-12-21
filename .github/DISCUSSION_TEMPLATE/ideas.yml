@@ -1,0 +1,26 @@
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share an idea for the skill: a new area, a sector module, a better template. Spanish or English are fine.
+        Comparte una idea: un área nueva, un módulo sectorial, una plantilla mejor. En español o en inglés.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What would you add or change, and who would it help?
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Area / Área
+      placeholder: "Health, public procurement, employment, foral law..."
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Collaboration / Colaboración
+      options:
+        - label: I could help write or review this / Podría ayudar a redactarlo o revisarlo

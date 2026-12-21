@@ -2,6 +2,18 @@
 
 All notable changes to this skill are listed here. Dates are in YYYY-MM-DD format.
 
+## [Unreleased]
+
+### Added
+- Claude Code plugin and marketplace manifests (`.claude-plugin/`), so the skill installs with `/plugin install`.
+- Documentation website on GitHub Pages, built from `SKILL.md` and `examples/` by `scripts/build_site.py`.
+- Three new examples: SaaS contract review, ransomware incident response, whistleblowing risk memo.
+- Monthly link check workflow that opens an issue for broken links.
+- Discussion forms for ideas and questions.
+
+### Changed
+- Authority websites in Appendix B are now links; APDCAT address corrected to apdcat.gencat.cat.
+
 ## [2.0-es] — 2026-12-21
 
 First release of the Spanish adaptation, based on `legal-super-skill` v1.0 by get-zeked.

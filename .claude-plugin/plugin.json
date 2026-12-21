@@ -1,0 +1,24 @@
+{
+  "name": "legal-spain-super-skill",
+  "version": "2.0.0",
+  "description": "Legal operations under Spanish and EU law: contract review, NDA triage, RGPD + LOPDGDD, compliance, risk memos and Spanish templates.",
+  "author": {
+    "name": "tsu007",
+    "url": "https://github.com/tsu007"
+  },
+  "homepage": "https://github.com/tsu007/legal-spain-super-skill",
+  "repository": "https://github.com/tsu007/legal-spain-super-skill",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "spain",
+    "derecho",
+    "gdpr",
+    "rgpd",
+    "lopdgdd",
+    "compliance",
+    "contracts"
+  ],
+  "skills": "./",
+  "icon": "./.claude-plugin/icon.png"
+}
